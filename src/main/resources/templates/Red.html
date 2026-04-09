@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital Management - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(to bottom right, #b3e5fc, #e1f5fe);
+            overflow-x: hidden;
+        }
+
+        /* HEADER */
+        header {
+            width: 100%;
+            padding: 20px 40px;
+            background: rgba(255, 255, 255, 0.85);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 28px;
+            color: #01579b;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            color: #0277bd;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #01579b;
+            max-width: 650px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .buttons a {
+            text-decoration: none;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            font-size: 18px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .insert { background: #0288d1; color: white; }
+        .insert:hover { background: #01579b; }
+
+        .view {
+            background: white;
+            border: 2px solid #0288d1;
+            color: #0288d1;
+        }
+        .view:hover { background: #e1f5fe; }
+
+        .update { background: #43a047; color: white; }
+        .update:hover { background: #2e7031; }
+
+        .delete { background: #e53935; color: white; }
+        .delete:hover { background: #ab000d; }
+
+        .search {
+            background: #ffd600;
+            color: #000;
+        }
+        .search:hover { background: #ffab00; }
+
+        /* SCROLL SECTIONS */
+        section {
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .scroll-section {
+            background: white;
+            margin: 40px auto;
+            padding: 40px;
+            width: 80%;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .scroll-section h3 {
+            color: #01579b;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .scroll-section p {
+            font-size: 17px;
+            color: #0277bd;
+        }
+
+        /* ADDITIONAL ENHANCED SECTIONS */
+        .feature-box {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            width: 280px;
+            background: linear-gradient(to bottom right, #e1f5fe, #ffffff);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .feature h4 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #01579b;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #01579b;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        
+        <h1>Hospital Management System</h1>
+    </header>
+
+    <div class="hero">
+        <h2>Welcome to Hospital Management</h2>
+        <p>Manage patient, doctor, room and medical data with ease — now with full CRUD operations and powerful search tools.</p>
+
+        <div class="buttons">
+            <a href="insert"><button class="btn insert">Insert Records</button></a>
+            <a href="view"><button class="btn view">View Records</button></a>
+            <a href="update"><button class="btn update">Update Records</button></a>
+            <a href="delete"><button class="btn delete">Delete Records</button></a>
+            <a href="search"><button class="btn search">Search Records</button></a>
+        </div>
+    </div>
+
+    <!-- FEATURES SECTION -->
+    <section>
+        <h2 style="color:#01579b; margin-bottom: 30px;">System Features</h2>
+
+        <div class="feature-box">
+            <div class="feature">
+                <h4>Efficient Data Handling</h4>
+                <p>Handle patients, doctors, rooms, labs, billing and more.</p>
+            </div>
+
+            <div class="feature">
+                <h4>User-Friendly Interface</h4>
+                <p>Clean dashboards and smooth navigation for all operations.</p>
+            </div>
+
+            <div class="feature">
+                <h4>Fast & Secure</h4>
+                <p>Top-level security ensures privacy and data protection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MORE SECTIONS FOR BETTER SCROLLING -->
+    <section class="scroll-section">
+        <h3>Departments</h3>
+        <p>Cardiology, Neurology, Orthopedics, Pediatrics, Emergency & more.</p>
+    </section>
+
+    <section class="scroll-section">
+        <h3>24/7 Support</h3>
+        <p>Our system is accessible anytime with constant monitoring.</p>
+    </section>
+
+    <section class="scroll-section">
+        <h3>Future Upgrades</h3>
+        <p>AI-based patient prediction system & automated reminders coming soon.</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Hospital Management System | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

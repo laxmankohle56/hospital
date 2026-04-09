@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form th:action="@{/save}" th:object="${doctor}" method="POST">
+        <input type="hidden" th:field="*{id}">
+        Name :
+        <input type="text" th:field="*{name}"><br><br>
+        City :
+        <input type="text" th:field="*{city}"><br><br>
+        <!-- Gmailid :
+        <input type="gmailid" th:field="*{gmailid}"><br><br> -->
+        Contact :
+        <input type="number" th:field="*{contact}">
+        <br><br>
+        <input type="submit">
+    </form>
+</body>
+
+</html>

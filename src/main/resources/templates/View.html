@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All Employee Detail .....</h1>
+    <table border="3px">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>City</th>
+                <!-- <th>gmailid</th> -->
+                <th>Contact</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr th:each="emp:${Alldata}">
+                <td th:text="${emp.id}"></td>
+                <td th:text="${emp.name}"></td>
+                <td th:text="${emp.city}"></td>
+                <!-- <td th:text="${emp.gmailid}"></td> -->
+                <td th:text="${emp.contact}"></td>
+
+                 <td>
+                    <button><a th:href="@{/edit/{id}(id=${emp.id})}">Edit</a></button>
+                    <button><a th:href="@{/delete/{id}(id=${emp.id})}">Delete</a></button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>
